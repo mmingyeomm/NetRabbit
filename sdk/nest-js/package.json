@@ -1,0 +1,19 @@
+{
+  "name": "mandolphin-decorator",
+  "version": "1.0.0",
+  "description": "NestJS decorator for Mandolphin",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": ["nestjs", "decorator", "mandolphin"],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "@nestjs/common": "^8.0.0",
+    "@nestjs/core": "^8.0.0",
+    "reflect-metadata": "^0.1.13"
+  }
+}
