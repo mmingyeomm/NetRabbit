@@ -1,7 +1,7 @@
 import axios from 'axios';
 
-const shared_utils_1 = require("/Users/mingyeom/solana/mandolphin/node_modules/@nestjs/common/utils/shared.utils");
-const constants_1 = require("/Users/mingyeom/solana/mandolphin/node_modules/@nestjs/common/constants");
+const shared_utils_1 = require("@nestjs/common/utils/shared.utils");
+const constants_1 = require("@nestjs/common/constants");
 
 
 export function Mandolphin(requestConfig: { time : string, request_amount: number }, prefixOrOptions?: string | string[] | any,) {
